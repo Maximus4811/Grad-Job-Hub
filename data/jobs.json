@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-22T14:37:17.700298+00:00",
-  "count": 40,
+  "updated": "2026-11-23T18:13:24.502945+00:00",
+  "count": 38,
   "jobs": [
     {
       "id": "reed-57507239",
@@ -15,28 +15,40 @@
       "sector": "fin"
     },
     {
+      "id": "reed-57600713",
+      "title": "Accounts Payable Specialist",
+      "company": "Robert Walters",
+      "location": "M13BN",
+      "url": "https://www.reed.co.uk/jobs/accounts-payable-specialist/57600713",
+      "salary_min": 28000.0,
+      "salary_max": 30000.0,
+      "posted_date": "23/11/2026",
+      "source": "Reed",
+      "sector": "fin"
+    },
+    {
+      "id": "adzuna-5976285591",
+      "title": "Data Analyst Graduate",
+      "company": "London Gatwick Airport",
+      "location": "UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5976285591?utm_medium=api&utm_source=21e0ce2d",
+      "salary_min": 0,
+      "salary_max": 5,
+      "posted_date": "2026-11-23T17:25:28Z",
+      "source": "Adzuna",
+      "sector": "fin"
+    },
+    {
       "id": "adzuna-5974894324",
       "title": "Manufacturing Engineering Graduate",
       "company": "Job Details",
       "location": "Brixworth, Northampton",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5974894324?se=CGHGMoLm8RGfx_Pr_uTsjg&utm_medium=api&utm_source=21e0ce2d&v=35B18AA1C532DB977B1626F42ECF397E5686611D",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5974894324?se=tNARjmnn8RG8oaiFbivFIA&utm_medium=api&utm_source=21e0ce2d&v=35B18AA1C532DB977B1626F42ECF397E5686611D",
       "salary_min": 33000,
       "salary_max": 33000,
       "posted_date": "2026-11-22T09:50:02Z",
       "source": "Adzuna",
       "sector": "mfg"
-    },
-    {
-      "id": "adzuna-5973121396",
-      "title": "Data Analyst Graduate",
-      "company": "London Gatwick Airport",
-      "location": "UK",
-      "url": "https://www.adzuna.co.uk/jobs/details/5973121396?utm_medium=api&utm_source=21e0ce2d",
-      "salary_min": 0,
-      "salary_max": 57,
-      "posted_date": "2026-11-20T17:15:26Z",
-      "source": "Adzuna",
-      "sector": "fin"
     },
     {
       "id": "adzuna-5965385764",
@@ -55,7 +67,7 @@
       "title": "Manufacturing Test Engineer - Graduate Programme 2027",
       "company": "MBDA",
       "location": "Stevenage, Hertfordshire",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5960209506?se=CGHGMoLm8RGfx_Pr_uTsjg&utm_medium=api&utm_source=21e0ce2d&v=7903E7EE88A96D556D223741ED59D3FE9EDB1EA6",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5960209506?se=tNARjmnn8RG8oaiFbivFIA&utm_medium=api&utm_source=21e0ce2d&v=7903E7EE88A96D556D223741ED59D3FE9EDB1EA6",
       "salary_min": 36000,
       "salary_max": 36000,
       "posted_date": "2026-11-10T09:57:27Z",
@@ -99,26 +111,14 @@
       "sector": "mfg"
     },
     {
-      "id": "adzuna-5949418137",
-      "title": "Process/ Chemical Engineering Graduate",
-      "company": "Tarmac",
-      "location": "Dunbar, East Lothian",
-      "url": "https://www.adzuna.co.uk/jobs/details/5949418137?utm_medium=api&utm_source=21e0ce2d",
-      "salary_min": 31750,
-      "salary_max": null,
-      "posted_date": "2026-11-01T15:02:11Z",
-      "source": "Adzuna",
-      "sector": "mfg"
-    },
-    {
-      "id": "adzuna-5949418126",
-      "title": "Process/ Chemical Engineering Graduate",
-      "company": "Tarmac",
-      "location": "Buxton, Derbyshire",
-      "url": "https://www.adzuna.co.uk/jobs/details/5949418126?utm_medium=api&utm_source=21e0ce2d",
-      "salary_min": 31750,
-      "salary_max": null,
-      "posted_date": "2026-11-01T15:02:11Z",
+      "id": "adzuna-5947740162",
+      "title": "Process / Chemical Engineering Graduate",
+      "company": "Tarmac Resourcing",
+      "location": "East Aberthaw, Barry",
+      "url": "https://www.adzuna.co.uk/jobs/details/5947740162?utm_medium=api&utm_source=21e0ce2d",
+      "salary_min": 33647.49,
+      "salary_max": 33647.49,
+      "posted_date": "2026-10-31T06:12:19Z",
       "source": "Adzuna",
       "sector": "mfg"
     },
@@ -130,18 +130,6 @@
       "url": "https://www.adzuna.co.uk/jobs/details/5947740219?utm_medium=api&utm_source=21e0ce2d",
       "salary_min": 35560.93,
       "salary_max": 35560.93,
-      "posted_date": "2026-10-31T06:12:19Z",
-      "source": "Adzuna",
-      "sector": "mfg"
-    },
-    {
-      "id": "adzuna-5947740162",
-      "title": "Process / Chemical Engineering Graduate",
-      "company": "Tarmac Resourcing",
-      "location": "East Aberthaw, Barry",
-      "url": "https://www.adzuna.co.uk/jobs/details/5947740162?utm_medium=api&utm_source=21e0ce2d",
-      "salary_min": 33647.49,
-      "salary_max": 33647.49,
       "posted_date": "2026-10-31T06:12:19Z",
       "source": "Adzuna",
       "sector": "mfg"
@@ -219,18 +207,6 @@
       "sector": "mfg"
     },
     {
-      "id": "adzuna-5947036598",
-      "title": "Process / Chemical Engineering Graduate",
-      "company": "Tarmac",
-      "location": "Barry, The Vale of Glamorgan",
-      "url": "https://www.adzuna.co.uk/jobs/details/5947036598?utm_medium=api&utm_source=21e0ce2d",
-      "salary_min": 31750,
-      "salary_max": null,
-      "posted_date": "2026-10-30T15:05:23Z",
-      "source": "Adzuna",
-      "sector": "mfg"
-    },
-    {
       "id": "adzuna-5941749129",
       "title": "Trainee Data Analyst , Finance Graduate , Investment Management Firm",
       "company": "JJ Search Ltd",
@@ -279,11 +255,11 @@
       "sector": "mfg"
     },
     {
-      "id": "reed-57573186",
+      "id": "reed-57572933",
       "title": "Digital & Technology Solutions Degree Apprenticeship - Consulting - Capgemini Invent UK",
       "company": "Capgemini",
       "location": "Manchester",
-      "url": "https://www.reed.co.uk/jobs/digital-technology-solutions-degree-apprenticeship-consulting-capgemini-invent-uk/57573186",
+      "url": "https://www.reed.co.uk/jobs/digital-technology-solutions-degree-apprenticeship-consulting-capgemini-invent-uk/57572933",
       "salary_min": 26500.0,
       "salary_max": 26500.0,
       "posted_date": "16/11/2026",
@@ -315,11 +291,11 @@
       "sector": "fin"
     },
     {
-      "id": "reed-57326824",
-      "title": "Graduate Management Trainee - Bolton",
+      "id": "reed-57326886",
+      "title": "Graduate Management Trainee - Stockport",
       "company": "Enterprise Mobility",
-      "location": "BL32ND",
-      "url": "https://www.reed.co.uk/jobs/graduate-management-trainee-bolton/57326824",
+      "location": "SK41HJ",
+      "url": "https://www.reed.co.uk/jobs/graduate-management-trainee-stockport/57326886",
       "salary_min": null,
       "salary_max": null,
       "posted_date": "09/09/2026",
@@ -339,11 +315,11 @@
       "sector": "fin"
     },
     {
-      "id": "reed-57326886",
-      "title": "Graduate Management Trainee - Stockport",
+      "id": "reed-57326824",
+      "title": "Graduate Management Trainee - Bolton",
       "company": "Enterprise Mobility",
-      "location": "SK41HJ",
-      "url": "https://www.reed.co.uk/jobs/graduate-management-trainee-stockport/57326886",
+      "location": "BL32ND",
+      "url": "https://www.reed.co.uk/jobs/graduate-management-trainee-bolton/57326824",
       "salary_min": null,
       "salary_max": null,
       "posted_date": "09/09/2026",
@@ -423,11 +399,11 @@
       "sector": "mfg"
     },
     {
-      "id": "reed-57525919",
+      "id": "reed-57526032",
       "title": "Senior Electrical Design Engineer - Distribution",
       "company": "AECOM",
       "location": "Manchester",
-      "url": "https://www.reed.co.uk/jobs/senior-electrical-design-engineer-distribution/57525919",
+      "url": "https://www.reed.co.uk/jobs/senior-electrical-design-engineer-distribution/57526032",
       "salary_min": null,
       "salary_max": null,
       "posted_date": "04/11/2026",
